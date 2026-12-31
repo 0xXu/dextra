@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>AppGroup</key><string>$(APP_GROUP)</string>
+    <key>ITSAppUsesNonExemptEncryption</key><false/>
+    <!-- The sandboxed Finder extension may hand files only to an app that declares them. Rank None keeps Dextra out of Open With. -->
+    <key>CFBundleDocumentTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeName</key><string>隔空投送项目</string>
+            <key>CFBundleTypeRole</key><string>Viewer</string>
+            <key>LSHandlerRank</key><string>None</string>
+            <key>LSItemContentTypes</key><array><string>public.data</string><string>public.directory</string></array>
+        </dict>
+    </array>
+    <key>NSServices</key>
+    <array>
+        <dict>
+            <key>NSMenuItem</key>
+            <dict><key>default</key><string>用 Dextra 处理所选项目</string></dict>
+            <key>NSMessage</key><string>showSelection</string>
+            <key>NSPortName</key><string>Dextra</string>
+            <key>NSSendFileTypes</key><array><string>public.item</string></array>
+            <key>NSSendTypes</key><array><string>public.file-url</string><string>NSFilenamesPboardType</string></array>
+            <key>NSRequiredContext</key><dict/>
+        </dict>
+    </array>
+</dict>
+</plist>

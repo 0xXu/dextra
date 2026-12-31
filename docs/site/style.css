@@ -1,0 +1,33 @@
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#f4f4f6, #1c1c1f);
+  --card: light-dark(#fff, #28282c);
+  --ink: light-dark(#17171a, #f2f2f4);
+  --soft: light-dark(#5c5c64, #a9a9b2);
+  --line: light-dark(#dedee3, #3a3a40);
+  --marker: #ffd121;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto; max-width: 720px; padding: 32px 20px 72px;
+  background: var(--page); color: var(--ink);
+  font: 17px/1.75 -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 40px; }
+header img { width: 40px; height: 40px; }
+header a.brand { margin-right: auto; font-size: 19px; font-weight: 700; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; }
+a { color: inherit; text-decoration-color: var(--marker); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--marker); outline-offset: 3px; border-radius: 4px; }
+h1 { margin: 0 0 8px; font-size: clamp(30px, 6vw, 40px); line-height: 1.25; text-wrap: balance; }
+h2 { margin: 44px 0 8px; font-size: 22px; line-height: 1.4; }
+p { margin: 0 0 14px; }
+ul, ol { margin: 0 0 14px; padding-left: 24px; }
+li { margin-bottom: 8px; }
+.soft { color: var(--soft); }
+.lead { font-size: 19px; }
+.shot { display: block; width: 100%; height: auto; margin: 28px 0; }
+.key { padding: 16px 20px; border-radius: 12px; background: var(--marker); color: #17171a; font-weight: 600; }
+details { border-bottom: 1px solid var(--line); }
+summary { padding: 14px 0; font-weight: 600; cursor: pointer; }
+.button { display: inline-block; padding: 10px 20px; border-radius: 10px; background: var(--marker); color: #17171a; font-weight: 600; text-decoration: none; }
