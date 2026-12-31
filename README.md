@@ -1,18 +1,22 @@
-# Dextra 2.0
+# Dextra
 
 <img src="docs/icon.png" width="96" alt="Dextra 图标">
+
+简体中文 | [English](README.en.md)
 
 用 Swift 6、SwiftUI 和 Finder Sync 编写的 macOS 右键工具。给空白处、文件夹、单个文件和多选分别设置常用操作。工作区包含原生 Xcode 工程，无第三方依赖。
 
 Dextra 在拉丁语里是「右手」。图标是字母 D，中间一条菜单项向右滑出。项目原名 Sideleaf，bundle ID 已改为 `com.Dextra`。系统把 Dextra 视为新应用，不会读取旧版的设置和授权。需要迁移时，先在旧版导出 JSON，再到 Dextra 导入，常用目录和授权需重新添加。
 
-[使用帮助](https://0xxu.github.io/dextra/) · [English](https://0xxu.github.io/dextra/en/) · [隐私政策](https://0xxu.github.io/dextra/privacy.html)
+[使用帮助](https://0xxu.github.io/dextra/) · [隐私政策](https://0xxu.github.io/dextra/privacy.html)
 
-![菜单页](docs/menu.png)
+<img src="docs/appstore/%E6%88%AA%E5%9B%BE/1-%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6.png" alt="右键就能新建文件">
 
-[⌘K 搜索](docs/search.png) · [模板](docs/templates.png)
+| <img src="docs/appstore/%E6%88%AA%E5%9B%BE/2-%E8%87%AA%E5%AE%9A%E4%B9%89%E8%8F%9C%E5%8D%95.png" alt="菜单由你编排"> | <img src="docs/appstore/%E6%88%AA%E5%9B%BE/3-%E6%96%87%E4%BB%B6%E6%A8%A1%E6%9D%BF.png" alt="常用文件，存成模板"> |
+|---|---|
+| <img src="docs/appstore/%E6%88%AA%E5%9B%BE/4-%E5%BF%AB%E6%8D%B7%E9%9D%A2%E6%9D%BF.png" alt="路径和链接，点一下就复制"> | <img src="docs/appstore/%E6%88%AA%E5%9B%BE/5-%E9%94%AE%E7%9B%98%E6%90%9C%E7%B4%A2.png" alt="不用鼠标，也找得到"> |
 
-## 2.0 的界面
+## 界面
 
 - **左边编辑，右边看效果**　「菜单」页左侧选择右键单击的位置（空白处、文件夹、单个文件、多选），并编辑这种情况下的菜单。右侧模拟访达里的结果，指针标出点击位置。指向左侧任意一项，右侧会高亮它，并展开它所在的子菜单。也可以直接在右侧点右键试用，预览不执行文件操作。
 - **列表和菜单长得一样**　列表里的「Dextra」就是菜单里的那个子菜单。它上面的项直接显示，缩进在下面的项收进子菜单。拖动任意一行，或用步进器调整。拖到「未显示」可隐藏。右键单击一行可上移、下移，旁白也提供同样的操作。
@@ -20,7 +24,7 @@ Dextra 在拉丁语里是「右手」。图标是字母 D，中间一条菜单�
 - **快捷面板**　每种复制格式直接显示结果，点一行即可复制。
 - **动效**　菜单从指针处弹出，列表实时让位，页面按方向滑入。开启「减弱动态效果」后只保留淡入淡出。
 
-一级菜单的项数不再限于 5 项。1.1 无法导入一级菜单多于 5 项（全部展开除外）的备份。
+一级菜单的项数不限。
 
 ## 核心用法
 

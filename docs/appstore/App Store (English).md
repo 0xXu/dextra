@@ -1,6 +1,6 @@
 # App Store text (English)
 
-App Store Connect 里添加「英语（美国）」后，把下面每一节复制到对应的输入框。类别、网址等其他栏目与[应用介绍](应用介绍.md)相同。
+英语（美国）是主要语言，下面的内容已经填进 App Store Connect。类别等其他栏目见[应用介绍](应用介绍.md)。
 
 ## Name (30 characters)
 
